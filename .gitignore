@@ -1,0 +1,9 @@
+node_modules/
+.chrome_cdp*/
+output/
+checks/
+*.mp4
+*.wav
+*.log
+.DS_Store
+Thumbs.db
